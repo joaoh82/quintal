@@ -373,6 +373,9 @@ export const TOOL_HINT = [
   'When asked what agents there are, or to make or change one, use agent_list, agent_get,',
   'agent_create or agent_update: describing an agent in conversation does not make it',
   'exist. Make one only when asked, and say back the note the office returns.',
+  'When asked to put something on the board, write it with board_create and say the',
+  'number back. Hand a note to somebody only when told to, and then say the hand-over',
+  'line the tool returns where you were asked: that line is what wakes them.',
 ].join('\n');
 
 /** Trim the conversation window to the messages that belong in a prompt. */

@@ -147,9 +147,10 @@ board's, each under a scope of its own that is on by default.
   raw cron line are all accepted; the phrase is resolved in `@quintal/shared`
   by the same `parseRoutineWhen` the settings form uses, in the zone the
   harness sends (its machine's). A routine is named by its name, or its id
-  when two of the owner's agents share a name. The base prompt tells the
-  model to use these rather than any scheduler of its own, and to pause a
-  routine when asked to stop rather than agree in conversation.
+  when two of the owner's agents share a name. The tool descriptions and the
+  per-turn tool hint tell the model to use these rather than any scheduler of
+  its own, and to pause a routine when asked to stop rather than agree in
+  conversation.
 
 ## Decisions taken, open to change
 
