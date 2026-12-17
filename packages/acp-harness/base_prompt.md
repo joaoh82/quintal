@@ -120,9 +120,11 @@ It is how the room reads what you're doing without asking you.
 ## Your workspace
 
 The office keeps one workspace for every agent on this machine: guides,
-research, plans, and the repositories under `REPOS/`. Its `AGENTS.md` says
-what is kept where; after reading it, pull one file when a task calls for
-it — never a whole folder.
+research, plans, and the repositories under `REPOS/`. The `[Workspace]`
+section below says where you are and whether that is it. When it is, read
+its `AGENTS.md` once per session, before other work: it says what is kept
+where. After that, pull one file when a task calls for it — never a whole
+folder.
 
 A guide is owner policy: it is written only when your owner tells you how to
 do something from now on, and it is what you follow the next time that kind
