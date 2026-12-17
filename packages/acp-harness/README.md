@@ -316,7 +316,11 @@ expensive.
   is the nest unless a fleet file or flag named somewhere else on purpose.
 
 The behavioural rules the *model* must follow live in
-[`base_prompt.md`](./base_prompt.md) — edit that before you edit code.
+[`base_prompt.md`](./base_prompt.md) — edit that before you edit code, and
+read it when agents start behaving oddly. It is sent at the start of every
+session, so keep it to manners that hold for every turn: when and how to use a
+particular tool belongs in that tool's description in `src/mcp/server.ts`,
+which the model already sees, not in the prompt as well.
 
 ## Parallelism
 
